@@ -1,0 +1,20 @@
+{
+  "name": "asyncgui",
+  "package": "asyncgui",
+  "version": "1.0.0",
+  "title": "مكتبة asyncgui — مكتبة asyncgui للغة APL للغة APL",
+  "description": "مكتبة asyncgui للغة APL. كلمات عربية للغة APL تلف حزمة asyncgui.",
+  "entry": "asyncgui_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "asyncgui"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "asyncgui"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-asyncgui"
+}
