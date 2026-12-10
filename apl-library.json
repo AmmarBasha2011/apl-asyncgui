@@ -3,7 +3,7 @@
  "package": "asyncgui",
  "version": "1.0.0",
  "title": "مكتبة asyncgui للغة APL",
- "description": "مكتبة asyncgui للغة APL. كلمات عربية للغة APL تلف حزمة asyncgui.",
+ "description": "مكتبة غير متزامنة خفيفة بأسماء عربية: بدء المهام، وحضانتها، وإدارتها.",
  "entry": "asyncgui_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
